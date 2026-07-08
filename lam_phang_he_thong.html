@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+<script>
+
+
+    function verifyLoanEligibility(user) {
+///Guard Clauses
+        if (user.isActive === false)
+            return "taikhoan dang bi khoa"
+        if (user.age <= 18)
+            return "ban chua du tuoi"
+        if (user.income <= 10000000)
+            return "thu nhap chua du dieu kien"
+        if (user.creditScore < 600)
+            return "diemtin dung qua thap"
+        if (user.hasBadDebt === true)
+            return "ban dang co no xau"
+        return "ban du dieu kien vay von"
+
+
+
+            // if (tuoi < 18) {
+            //   resultDiv.innerHTML = `<div class="error-box">Lỗi: Bạn chưa đủ 18 tuổi để xem phim này.</div>`;
+            // return console.log("Bạn chưa đủ 18 tuổi để xem phim này.");
+            //}
+
+
+// BAD CODE: 5 tầng điều kiện lồng nhau cực kỳ khó bảo trì
+
+
+
+    }
+
+    // --- KHU VỰC THỬ NGHIỆM CỦA HỌC VIÊN ---
+    const testUser = {
+        isActive: true,
+        age: 25,
+        income: 15000000,
+        creditScore: 650,
+        hasBadDebt: false
+    };
+    console.log("Kết quả test:", verifyLoanEligibility(testUser));
+</script>
+</body>
+</html>
